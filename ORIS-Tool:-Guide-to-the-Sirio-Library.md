@@ -1,0 +1,1 @@
+This wiki provides a guide to main functions of the Sirio library and to its API.
