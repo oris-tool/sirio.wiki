@@ -23,7 +23,7 @@ t3.addFeature(StochasticTransitionFeature.newUniformInstance("5", "15"));
 
 Static factory methods are available
 in
-[`StochasticTransitionFeature`](http://www.oris-tool.org/apidoc/org/oristool/models/stpn/StochasticTransitionFeature.html) to
+[`StochasticTransitionFeature`](https://www.oris-tool.org/apidoc/org/oristool/models/stpn/trees/StochasticTransitionFeature.html) to
 to create firing times with many PDF, such as uniform, deterministic,
 exponential, expolynomial (among others).
 
