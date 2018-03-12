@@ -193,3 +193,29 @@ for (Marking m : probs.keySet()) {
     System.out.printf("%1.6f -- %s%n", probs.get(m), m);
 }
 ```
+#### OneGenTransient: Analysis under enabling restriction
+
+The analysis method `OneGenTransient` can be applied when the
+STPN has at most one general transition enabled in each state.
+
+This method builds a the CTMC subordinated to each general transition;
+transient probabilities are then computed using uniformization and
+combined with the firing PDF of general transitions.
+
+The analysis can be launched using instances of `OneGenTransient`:
+
+``` java
+OneGenTransient analysis = OneGenTransient.builder()
+    .timeBound("5")
+    .timeStep("0.1")
+    .error("0.001")
+    .build();
+
+TransientSolution<DeterministicEnablingState, Marking> solution =
+    analysis.compute(pn, m);
+
+System.out.println("The transient probabilities at time 1.0:");
+for (int j = 0; j < result.getColumnStates().size(); j++) {
+    System.out.printf("%1.6f -- %s%n", result.getSolution()[10][0][j],
+            result.getColumnStates().get(j));
+```
