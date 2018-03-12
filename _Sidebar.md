@@ -1,6 +1,6 @@
 - [Home](Home)
 - [Installation](Installation)
-- [Introduction](Introduction)
+- [Introduction: Petri nets](Introduction:-Petri-nets)
 - [QuickStart: Building a model](QuickStart:-Building-a-model)
 - [Time Petri Nets](Time-Petri-Nets)
 - [Stochastic Time Petri Nets](Stochastic-Time-Petri-Nets)
