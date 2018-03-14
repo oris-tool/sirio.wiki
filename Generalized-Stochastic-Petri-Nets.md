@@ -58,6 +58,7 @@ The available options when building `GSPNSteadyState` are:
    considered equal to `0.0` in the analysis (`1e-9` by default).
 - `stopOn(Supplier<StopCriterion>)`: to stop the analysis on some
   nodes (never by default).
+- `stopOn(MarkingCondition)`: to use a simple `MarkingCondition` as stop criterion.
 
 #### GSPNTransient
 
@@ -87,3 +88,4 @@ The available options when building `GSPNTransient` are:
 - `error(double)`: specifies the error allowed in the computation of Poisson probabilities with the Fox-Glynn algorithm (for each time point, `1e-6` by default).
 - `epsilon(double)`: specifies the threshold used to decide whether a probability value should be considered equal to `0.0` in the analysis (`1e-9` by default).
 - `stopOn(Supplier<StopCriterion>)`: to stop the analysis on some nodes (never by default).
+- `stopOn(MarkingCondition)`: to use a simple `MarkingCondition` as stop criterion.
