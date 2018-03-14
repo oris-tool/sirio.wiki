@@ -59,3 +59,4 @@ The available options when building `TimedAnalysis` are:
   select the next state (FIFO by default).
 - `stopOn(Supplier<StopCriterion>)`: to stop the analysis on some
   nodes (never by default).
+- `stopOn(MarkingCondition)`: to use a simple `MarkingCondition` as stop criterion.
