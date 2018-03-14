@@ -15,7 +15,8 @@ imm.addFeature(StochasticTransitionFeature.newDeterministicInstance("0"));
 ```
 You can pass additional parameters to set the weight of the transition:
 ```java
-StochasticTransitionFeature.newDeterministicInstance(BigDecimal.ZERO, BigDecimal.TEN); // weight is 10
+// weight is 10
+StochasticTransitionFeature.newDeterministicInstance(BigDecimal.ZERO, BigDecimal.TEN);
 ```
 The weight can even depend on the number of tokens assigned to places by the current marking:
 ```java
