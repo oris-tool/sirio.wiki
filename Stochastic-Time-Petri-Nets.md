@@ -71,6 +71,7 @@ The available options when building `TreeTransient` are:
   select the next state to explore in the tree (FIFO by default).
 - `stopOn(Supplier<StopCriterion>)`: to stop the analysis on some
   nodes (never by default).
+- `stopOn(MarkingCondition)`: to use a simple `MarkingCondition` as stop criterion.
 
 Note that FIFO and LIFO policies expand all transition firings in the
 tree until an absorbing state (where no transition is enabled) is
@@ -138,6 +139,7 @@ The available options when building `RegTransient` are:
   select the next state to explore in the tree (FIFO by default).
 - `stopOn(Supplier<StopCriterion>)`: to stop the analysis on some
   nodes (never by default).
+- `stopOn(MarkingCondition)`: to use a simple `MarkingCondition` as stop criterion.
 - `normalizeKernels(boolean)`: whether to normalize of global kernel
   (false by default). Without normalization, defective kernel rows
   produce probabilities that sum to less than 1, but they are
