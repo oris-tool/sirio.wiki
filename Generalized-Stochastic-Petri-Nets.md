@@ -23,6 +23,8 @@ The weight can even depend on the number of tokens assigned to places by the cur
 StochasticTransitionFeature.newDeterministicInstance(BigDecimal.ZERO,
     MarkingExpr.from("2 * somePlace", petriNet));
 ```
+In this case, note that the transition will be disabled if the weight evaluates to zero or to a negative value.
+
 To set the priority of an immediate transition, you can use the `Priority` feature (the default priority is equal to `Integer.MIN_VALUE`):
 ```java
 imm.addFeature(new Priority(42));
